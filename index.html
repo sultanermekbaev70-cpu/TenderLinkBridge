@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TenderLink Bridge — Web3 тендеры</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">TenderLink<span>Bridge</span></div>
+        <button class="connect-btn" id="connectWallet">Подключить кошелёк</button>
+    </nav>
+
+    <section class="hero">
+        <h1>Web3-обвязка для тендеров и B2B-сделок</h1>
+        <p>Без посредников. Без бумажной волокиты. Только доверие, обеспеченное блокчейном.</p>
+        <a href="#how" class="btn">Как это работает</a>
+    </section>
+
+    <section id="how" class="info">
+        <h2>Как работает TenderLink Bridge</h2>
+        <div class="steps">
+            <div class="step">
+                <h3>1. Интеграция</h3>
+                <p>Наша система подключается к существующим тендерным платформам как модуль.</p>
+            </div>
+            <div class="step">
+                <h3>2. Смарт-контракт</h3>
+                <p>Деньги блокируются до подтверждения доставки — всё автоматически и прозрачно.</p>
+            </div>
+            <div class="step">
+                <h3>3. Гарантия доверия</h3>
+                <p>Оплата переводится продавцу только после подтверждения выполнения условий.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <h2>Преимущества</h2>
+        <ul>
+            <li>💠 Безопасные сделки на блокчейне</li>
+            <li>⚡ Автоматические смарт-контракты</li>
+            <li>🌍 Работает между странами</li>
+            <li>💰 Прозрачная комиссия</li>
+        </ul>
+    </section>
+
+    <section id="bids" class="bids">
+        <h2>Активный тендер</h2>
+        <p>Все участники и их ставки (минимальная ставка побеждает)</p>
+
+        <div class="tender-info">
+            <table id="tenderTable">
+                <thead>
+                    <tr>
+                        <th>Участник</th>
+                        <th>Ставка (USD)</th>
+                        <th>Дата</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        
+        <button id="addBidBtn">💰 Подать ставку</button>
+
+        <canvas id="tenderChart" width="400" height="150"></canvas>
+        <div id="winner" class="winner"></div>
+    </section>
+
+    <footer>
+        <p>© 2025 TenderLink Bridge | Web3 доверие для Центральной Азии</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
